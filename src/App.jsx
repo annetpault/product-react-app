@@ -6,7 +6,9 @@ import './App.css'
 import AddProduct from './components/AddProduct'
 import SearchProduct from './components/SearchProduct'
 import DeleteProduct from './components/DeleteProduct'
+import ViewProduct from './components/ViewProduct'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -18,6 +20,7 @@ function App() {
         <Route path='/' element={<AddProduct />} />
         <Route path='/search' element={<SearchProduct />} />
         <Route path='/delete' element={<DeleteProduct />} />
+        <Route path='/view' element={<ViewProduct />} />
       </Routes>
       </BrowserRouter>
     </>
